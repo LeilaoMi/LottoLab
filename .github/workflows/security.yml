@@ -36,7 +36,7 @@ jobs:
     permissions:
       contents: read
       pull-requests: write
-    uses: LeilaoMi/security-workflows/.github/workflows/dependency-review.yml@6e73d69a8a3aa4ff715388f5f8c53add8f1c57b8 # v4
+    uses: LeilaoMi/security-workflows/.github/workflows/dependency-review.yml@9a7caf1858763e57a9796ec3be8f3be6db887bec # v5
   lint:
     uses: LeilaoMi/security-workflows/.github/workflows/lint.yml@6e73d69a8a3aa4ff715388f5f8c53add8f1c57b8 # v4
     with:
