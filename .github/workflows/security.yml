@@ -19,7 +19,7 @@ jobs:
     permissions:
       contents: read
       security-events: write
-    uses: LeilaoMi/security-workflows/.github/workflows/semgrep.yml@6e73d69a8a3aa4ff715388f5f8c53add8f1c57b8 # v4
+    uses: LeilaoMi/security-workflows/.github/workflows/semgrep.yml@9a7caf1858763e57a9796ec3be8f3be6db887bec # v5
   trivy:
     permissions:
       contents: read
