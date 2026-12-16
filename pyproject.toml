@@ -8,9 +8,9 @@ version = "1.1.1"
 description = "Reproducible lottery data and probability experiments"
 requires-python = ">=3.12"
 dependencies = [
-  "fastapi==0.165.0", "uvicorn==0.55.0", "pydantic==2.14.4",
-  "pydantic-settings==2.16.3", "sqlalchemy==2.1.9", "alembic==1.20.1",
-  "psycopg[binary]==3.3.9", "httpx==0.29.0", "python-multipart==0.0.34",
+  "fastapi==0.166.0", "uvicorn==0.56.0", "pydantic==2.14.4",
+  "pydantic-settings==2.16.4", "sqlalchemy==2.1.10", "alembic==1.20.1",
+  "psycopg[binary]==3.3.10", "httpx==0.29.0", "python-multipart==0.0.34",
   "numpy==2.5.5", "scipy==1.18.1", "scikit-learn==1.9.1",
   "beautifulsoup4==4.15.0", "tzdata==2026.6",
 ]
